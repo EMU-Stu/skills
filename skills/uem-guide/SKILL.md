@@ -5,7 +5,7 @@ description: 应急管理大学（应大）校情百科与新生指南知识库�
 
 # 应大指南（uem-guide）
 
-应急管理大学（原华北科技学院 + 防灾科技学院合并，校址河北三河燕郊）的知识问答 skill。知识库来自应大Wiki（uem.xingqiwu.net.cn）与学长撰写的《应大使用说明》（飞书文档）。
+应急管理大学（原华北科技学院 + 防灾科技学院合并，校址河北三河燕郊）的知识问答 skill。知识库来自应大Wiki（uem.xingqiwu.net.cn）与 Edge 撰写的[《应大使用说明》](https://ucnift0madf0.feishu.cn/wiki/CCtNwuLEfibiE6kwrUJcnSLuntc)。
 
 ## 使用流程
 
@@ -38,4 +38,4 @@ description: 应急管理大学（应大）校情百科与新生指南知识库�
 
 ## 版权说明
 
-`08-应大使用说明.md` 内容来自飞书文档《应大使用说明》（撰稿人 Edge），采用 **CC BY-NC-SA 4.0** 协议；若大段引用或转售分发该部分内容，需保留署名、非商业使用、相同协议共享。其余板块来自应大Wiki。
+`08-应大使用说明.md` 内容来自飞书文档[《应大使用说明》](https://ucnift0madf0.feishu.cn/wiki/CCtNwuLEfibiE6kwrUJcnSLuntc)（撰稿人 Edge），采用 **CC BY-NC-SA 4.0** 协议；若大段引用或转售分发该部分内容，需保留署名、非商业使用、相同协议共享。其余板块来自应大Wiki。
